@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+      "clause": "positive-dimension",
+      "conclusion": "The identity and product conditions are quantified over the whole positive dimension range.",
+      "definitions": "Fin d indexes rows and columns by residues modulo d.",
+      "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+      "hypotheses": "The source ranges over positive matrix orders.",
+      "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+      "quantifiers": "Section IV.B asks about all dimensions.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the matrix conjecture in arXiv v1. Theorem 20 and Lemma 21 establish a scalar spectral restriction and scalar multiplication closure. The cited later TrureTuring disproof uses the square of a member in dimension ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+      "clause": "circulant-unitary",
+      "conclusion": "The witness captures precisely the circulation and unitarity required in Definition 6.",
+      "definitions": "Putting the source row j equal to zero in Eq. (7) expresses U_(i,k) as a function z(i−k) of the cyclic difference. Conversely this difference satisfies Eq. (7).",
+      "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+      "hypotheses": "The witness itself is complex, circulant and unitary.",
+      "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+      "quantifiers": "An entire vector z indexes one complex circulant realization for each admitted B.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the matrix conjecture in arXiv v1. Theorem 20 and Lemma 21 establish a scalar spectral restriction and scalar multiplication closure. The cited later TrureTuring disproof uses the square of a member in dimension ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+      "clause": "entrywise-squared-modulus",
+      "conclusion": "The displayed equality specifies precisely the real matrix admitted by this witness.",
+      "definitions": "Matrix.circulant z has entry z(i−j), and its complex norm is the source absolute value.",
+      "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+      "hypotheses": "Square unitarity gives nonnegative squared moduli and row and column sums one. The cyclic difference gives circulation of B.",
+      "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+      "quantifiers": "The equality of matrices enforces the condition at every pair of indices.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the matrix conjecture in arXiv v1. Theorem 20 and Lemma 21 establish a scalar spectral restriction and scalar multiplication closure. The cited later TrureTuring disproof uses the square of a member in dimension ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+      "clause": "identity",
+      "conclusion": "The first conjunct encodes the unit requirement.",
+      "definitions": "The numeral 1 denotes the identity matrix for ordinary matrix multiplication.",
+      "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+      "hypotheses": "The complex circulant identity supplies a lift.",
+      "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+      "quantifiers": "One identity must belong in each positive dimension.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the matrix conjecture in arXiv v1. Theorem 20 and Lemma 21 establish a scalar spectral restriction and scalar multiplication closure. The cited later TrureTuring disproof uses the square of a member in dimension ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+      "clause": "ordinary-product",
+      "conclusion": "The whole product must admit a circulant complex unitary lift.",
+      "definitions": "The star operation between A and B is ordinary matrix multiplication with inherited associativity.",
+      "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+      "hypotheses": "Each factor separately admits a circulant complex unitary lift.",
+      "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+      "quantifiers": "Both factors are arbitrary in the same positive order.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the matrix conjecture in arXiv v1. Theorem 20 and Lemma 21 establish a scalar spectral restriction and scalar multiplication closure. The cited later TrureTuring disproof uses the square of a member in dimension ten.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d2800d0b79bac38c1aaca2c9c16e889d51b5d8d479f79d7e301a030c5a48248b",
+  "repository": "lean4human/L4H-20261209-022702-1DF6-DoublyCirculantUnistochasticMonoid",
+  "reviewer_operation": "site-review-5wFmtYahNUHIb-03I8PF2As_W4MSlNJ1JayhZ3MBW88",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four authors and 2021 preprint date are documented on the fixed arXiv record. The v1 text uses Definition 6 and asks about all dimensions on p. 12. The conjecture is explicit in the paragraph after Eq. (82) on p. 13. Both submitted languages, the frozen manuscript and the exact registered Lean target preserve the positive dimension, cyclic index convention, complex unitary lift, squared moduli, identity and ordinary product. The scalar hypocycloid result and the original low-dimensional results retain their stated scope. The later fixed TrureTuring declaration has type ¬ claim, with claim definitionally equal to the frozen proposition.",
+  "source_digest": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347",
+  "target_id": "proposition"
+}
