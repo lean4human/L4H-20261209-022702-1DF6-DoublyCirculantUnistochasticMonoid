@@ -9,5 +9,36 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-022702-1DF6-DoublyCirculantUnistochasticMonoid",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $d$, does the set $C_d^2$ of $d\\times d$ doubly circulant unistochastic matrices form a monoid under ordinary matrix multiplication? The conjecture asserts that $I_d\\in C_d^2$ and that for all $A,B\\in C_d^2$, $AB\\in C_d^2$.",
+          "title": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski’s monoid conjecture for doubly circulant unistochastic matrices",
+          "value": "This asks whether two successive transitions obtained from circulant unitary matrices can be realized by a single circulant unitary matrix with the same entrywise transition probabilities as their product."
+        },
+        "zh": {
+          "statement": "对每个正整数 $d$，全体 $d\\times d$ 双循环酉随机矩阵组成的集合 $C_d^2$ 在普通矩阵乘法下是否构成幺半群？猜想断言 $I_d\\in C_d^2$，且对任意 $A,B\\in C_d^2$，均有 $AB\\in C_d^2$。",
+          "title": "Rajchel-Mieldzioć、Korzekwa、Puchała 与 Życzkowski 的双循环酉随机矩阵幺半群猜想",
+          "value": "这个问题考察两个由循环酉矩阵诱导的转移相继作用后，能否由一个循环酉矩阵实现所得乘积的全部转移概率。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Grzegorz Rajchel-Mieldzioć",
+          "Kamil Korzekwa",
+          "Zbigniew Puchała",
+          "Karol Życzkowski"
+        ],
+        "locator": "§IV.B, p. 13, after Lemma 21 and Eq. (82), paragraph beginning “Lemma 21 then shows”.",
+        "path": "README.md",
+        "prior_credit": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski posed the conjecture and established the d ≤ 3 cases using Eq. (52), Lemma 18 and the discussion after Lemma 21, with d = 1 immediate. Their Theorem 20 and Lemma 21 establish the scalar spectral bound and its multiplicative closure. TrureTuring later gave a Lean refutation of the matrix conjecture by squaring a matrix in dimension ten, with the construction valid in every even dimension at least ten.",
+        "revision": "7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
+        "sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347"
+      },
+      "state": "preparing",
+      "target_digest": "f7bd858c31e0a6483e5e05c4f6918f123ee1514e0e601f729271aa7be3567f96"
+    }
+  }
 }
