@@ -1,0 +1,102 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every positive integer $d$, does the set $C_d^2$ of $d\\times d$ doubly circulant unistochastic matrices form a monoid under ordinary matrix multiplication?",
+      "id": "positive-dimension",
+      "lean_fragment": "∀ d : ℕ, 0 < d →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there is a complex unitary matrix $U$ satisfying $U_{j+\\ell,k}=U_{j,k-\\ell}$ for all $j,k,\\ell$",
+      "id": "circulant-unitary",
+      "lean_fragment": "∃ z : Fin d → ℂ, Matrix.circulant z ∈ Matrix.unitaryGroup (Fin d) ℂ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "and $B_{jk}=|U_{jk}|^2$ for all $j,k$.",
+      "id": "entrywise-squared-modulus",
+      "lean_fragment": "B = Matrix.of (fun i j => ‖z (i - j)‖ ^ 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The conjecture asserts that $I_d\\in C_d^2$",
+      "id": "identity",
+      "lean_fragment": "DoublyCirculantMonoid.HasCirculantLift (1 : Matrix (Fin d) (Fin d) ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "and that for all $A,B\\in C_d^2$, $AB\\in C_d^2$.",
+      "id": "ordinary-product",
+      "lean_fragment": "∀ A B : Matrix (Fin d) (Fin d) ℝ,\n      DoublyCirculantMonoid.HasCirculantLift A →\n      DoublyCirculantMonoid.HasCirculantLift B →\n      DoublyCirculantMonoid.HasCirculantLift (A * B)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
+  "reading": {
+    "en": {
+      "contribution": "The conjecture asks for a circulant complex unitary realization of the full product of any two matrices in C_d², in every positive dimension.",
+      "credit": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski posed the conjecture in arXiv:2101.11288v1 and proved order-three closure. TrureTuring later formalized a counterexample in dimension ten and a family in all even dimensions at least ten.",
+      "motivation": "A common Fourier basis diagonalizes the circulant matrices. Theorem 20 and Lemma 21 bound product eigenvalues inside the d-hypocycloid.",
+      "statement": "For every positive integer $d$, does the set $C_d^2$ of $d\\times d$ doubly circulant unistochastic matrices form a monoid under ordinary matrix multiplication? The conjecture asserts that $I_d\\in C_d^2$ and that for all $A,B\\in C_d^2$, $AB\\in C_d^2$.",
+      "title": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski’s monoid conjecture for doubly circulant unistochastic matrices"
+    },
+    "zh": {
+      "contribution": "猜想询问在每个正整数阶中，集合 C_d² 的任意两个矩阵相乘后，所得矩阵是否仍可由循环复酉矩阵实现。",
+      "credit": "Rajchel-Mieldzioć、Korzekwa、Puchała 与 Życzkowski 在 arXiv:2101.11288v1 中提出猜想，并证明三阶封闭性。TrureTuring 随后形式化了十阶反例和所有至少为十的偶数阶中的反例族。",
+      "motivation": "循环矩阵可以在同一 Fourier 基下对角化。定理 20 与引理 21 给出乘积特征值的 d 内摆线区域约束。",
+      "statement": "对每个正整数 $d$，全体 $d\\times d$ 双循环酉随机矩阵组成的集合 $C_d^2$ 在普通矩阵乘法下是否构成幺半群？猜想断言 $I_d\\in C_d^2$，且对任意 $A,B\\in C_d^2$，均有 $AB\\in C_d^2$。",
+      "title": "Rajchel-Mieldzioć、Korzekwa、Puchała 与 Życzkowski 的双循环酉随机矩阵幺半群猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-022702-1DF6-DoublyCirculantUnistochasticMonoid",
+  "review_scope": {
+    "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+    "correspondence": {
+      "conclusion": "The real identity and all ordinary products of members also admit lifts as in Definition 6.",
+      "correspondence": "Equation (7) is equivalent to a vector indexed by i−j. Such a lift makes B circulant and bistochastic. Matrix multiplication supplies associativity, so the identity and closure conjuncts give monoid membership.",
+      "definitions": "Definitions 4–6 and Eq. (7), pp. 3–4, specify the real probability matrix and its circulant complex unitary witness.",
+      "hypotheses": "The dimension is positive. Each input matrix admits its own lift as in Definition 6.",
+      "reviewer": "site-review-5wFmtYahNUHIb-03I8PF2As_W4MSlNJ1JayhZ3MBW88",
+      "scope": "This is the unnumbered matrix monoid conjecture for C_d². Conjecture 9 concerns L_d. Conjecture 19 concerns equality with C_d ∩ U_d. Section V also asks about bracelet sufficiency and star-shapedness.",
+      "source_statement": "arXiv:2101.11288v1, §IV.B, pp. 12–13, culminating in the paragraph after Lemma 21 and Eq. (82) on p. 13. HTML anchor https://arxiv.org/html/2101.11288v1#S4.SS2.p10.2."
+    },
+    "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+    "domains": "Positive natural dimensions, indices in Fin d with arithmetic modulo d, real square matrices, and complex square unitary lifts.",
+    "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+    "preparer": "site-publication-7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
+    "reviewer": "site-review-5wFmtYahNUHIb-03I8PF2As_W4MSlNJ1JayhZ3MBW88",
+    "source_sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347",
+    "target_digest": "f7bd858c31e0a6483e5e05c4f6918f123ee1514e0e601f729271aa7be3567f96"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Grzegorz Rajchel-Mieldzioć",
+      "Kamil Korzekwa",
+      "Zbigniew Puchała",
+      "Karol Życzkowski"
+    ],
+    "locator": "§IV.B, p. 13, after Lemma 21 and Eq. (82), paragraph beginning “Lemma 21 then shows”.",
+    "path": "README.md",
+    "prior_credit": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski posed the conjecture and established the d ≤ 3 cases using Eq. (52), Lemma 18 and the discussion after Lemma 21, with d = 1 immediate. Their Theorem 20 and Lemma 21 establish the scalar spectral bound and its multiplicative closure. TrureTuring later gave a Lean refutation of the matrix conjecture by squaring a matrix in dimension ten, with the construction valid in every even dimension at least ten.",
+    "revision": "7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
+    "sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347"
+  },
+  "source_digest": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347",
+  "sources": {
+    "README.md": {
+      "sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Complex.Basic\nimport Mathlib.LinearAlgebra.Matrix.Circulant\nimport Mathlib.LinearAlgebra.UnitaryGroup\n\n/-- Definition 6 of arXiv:2101.11288v1, with indices modulo d. -/\ndef DoublyCirculantMonoid.HasCirculantLift {d : ℕ}\n    (B : Matrix (Fin d) (Fin d) ℝ) : Prop :=\n  ∃ z : Fin d → ℂ, Matrix.circulant z ∈ Matrix.unitaryGroup (Fin d) ℂ ∧\n    B = Matrix.of (fun i j => ‖z (i - j)‖ ^ 2)\n\n/-- The monoid conjecture in Section IV.B after Lemma 21 of arXiv:2101.11288v1. -/\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 0 < d →\n    DoublyCirculantMonoid.HasCirculantLift (1 : Matrix (Fin d) (Fin d) ℝ) ∧\n    ∀ A B : Matrix (Fin d) (Fin d) ℝ,\n      DoublyCirculantMonoid.HasCirculantLift A →\n      DoublyCirculantMonoid.HasCirculantLift B →\n      DoublyCirculantMonoid.HasCirculantLift (A * B)\n",
+    "state": "preparing",
+    "target_digest": "f7bd858c31e0a6483e5e05c4f6918f123ee1514e0e601f729271aa7be3567f96"
+  },
+  "target_id": "proposition"
+}
