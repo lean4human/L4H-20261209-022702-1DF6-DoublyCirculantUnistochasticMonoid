@@ -24,6 +24,30 @@
           "value": "这个问题考察两个由循环酉矩阵诱导的转移相继作用后，能否由一个循环酉矩阵实现所得乘积的全部转移概率。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension one is included and consists of the identity in this set. Dimension zero is outside the source range. Equation (52) supplies the two-dimensional lift, and Lemmas 18 and 21 together with the paragraph after Eq. (82) give the order-three monoid result.",
+        "correspondence": {
+          "conclusion": "The real identity and all ordinary products of members also admit lifts as in Definition 6.",
+          "correspondence": "Equation (7) is equivalent to a vector indexed by i−j. Such a lift makes B circulant and bistochastic. Matrix multiplication supplies associativity, so the identity and closure conjuncts give monoid membership.",
+          "definitions": "Definitions 4–6 and Eq. (7), pp. 3–4, specify the real probability matrix and its circulant complex unitary witness.",
+          "hypotheses": "The dimension is positive. Each input matrix admits its own lift as in Definition 6.",
+          "reviewer": "site-review-5wFmtYahNUHIb-03I8PF2As_W4MSlNJ1JayhZ3MBW88",
+          "scope": "This is the unnumbered matrix monoid conjecture for C_d². Conjecture 9 concerns L_d. Conjecture 19 concerns equality with C_d ∩ U_d. Section V also asks about bracelet sufficiency and star-shapedness.",
+          "source_statement": "arXiv:2101.11288v1, §IV.B, pp. 12–13, culminating in the paragraph after Lemma 21 and Eq. (82) on p. 13. HTML anchor https://arxiv.org/html/2101.11288v1#S4.SS2.p10.2."
+        },
+        "dependencies": "The frozen definition uses Mathlib circulant matrices, the complex matrix unitary group and squared norms. The later disproof is TrureTuring DoublyCirculantMonoid.result at 63185f022feaf2e0fd83ec4ad53ca657f4ea77f2, line 328.",
+        "domains": "Positive natural dimensions, indices in Fin d with arithmetic modulo d, real square matrices, and complex square unitary lifts.",
+        "evidence": {
+          "audit_sha256": "7c6ac4c9380e2c2c482f4f4cd3b763e2c387cfaac93004c708eeabfcf4f35483",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d2800d0b79bac38c1aaca2c9c16e889d51b5d8d479f79d7e301a030c5a48248b"
+        },
+        "nonvacuity": "In each positive dimension the complex identity is a circulant unitary and its entrywise squared moduli give the real identity.",
+        "preparer": "site-publication-7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
+        "reviewer": "site-review-5wFmtYahNUHIb-03I8PF2As_W4MSlNJ1JayhZ3MBW88",
+        "source_sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347",
+        "target_digest": "f7bd858c31e0a6483e5e05c4f6918f123ee1514e0e601f729271aa7be3567f96"
+      },
       "source": {
         "authors": [
           "Grzegorz Rajchel-Mieldzioć",
@@ -37,7 +61,7 @@
         "revision": "7c45aa7d2c5e1b2ed141fb20e019a13f830f0da2",
         "sha256": "aea095a66e9043812a602be0a3c3d33e67dd611a709b6f18856e2cc839d58347"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f7bd858c31e0a6483e5e05c4f6918f123ee1514e0e601f729271aa7be3567f96"
     }
   }
